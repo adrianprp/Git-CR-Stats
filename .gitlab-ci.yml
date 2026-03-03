@@ -1,0 +1,34 @@
+image: gcr.io/google.com/cloudsdktool/google-cloud-cli:530.0.0
+
+variables:
+  DOCKER_HOST: tcp://docker:2375
+  DOCKER_TLS_CERTDIR: ""
+
+services:
+  - name: docker:19.03.12-dind
+    entrypoint: ["env", "-u", "DOCKER_HOST"]
+    command: ["dockerd-entrypoint.sh"] 
+
+stages:
+- deploy
+
+.DEPLOY:
+  environment:
+    name: git-cr-stats
+  only:
+    - master
+  script:
+    - docker build --build-arg GITLAB_TOKEN=${GITLAB_TOKEN} --build-arg GITLAB_URL=${GITLAB_URL} --build-arg JIRA_DOMAIN=${JIRA_DOMAIN} --build-arg JIRA_EMAIL=${JIRA_EMAIL} --build-arg JIRA_TOKEN=${JIRA_TOKEN} --build-arg JIRA_PROJECT_KEY=${JIRA_PROJECT_KEY} -t $IMAGE_TAG .
+
+#-------------------------------------------------- #
+# Deploy 
+
+deploy:
+  extends: .DEPLOY
+  allow_failure: false
+  when: always
+  only:
+    - master
+  stage: deploy
+  variables:
+    ENV: prod
