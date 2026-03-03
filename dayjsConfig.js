@@ -92,59 +92,7 @@ export const bizConfigByZone = {
 
 
 export const authorTimezones = {
-	'Adrian Pripon': 'Europe/Bucharest',
-	'Raul Vasile': 'Europe/Bucharest',
-	'Alexandra Codita': 'Europe/Bucharest', 
-	'Mariana Gheorghe': 'Europe/Bucharest', 
-	'Gabriela Trifu': 'Europe/Bucharest', 
-	'Bogdan Deaconescu': 'Europe/Bucharest', 
-	'Stefan Vlad': 'Europe/Bucharest', 
-	'Catalin Moraru': 'Europe/Bucharest', 
-	'Dragos Bodea': 'Europe/Bucharest', 
-	'Silviu Paunel': 'Europe/Bucharest', 
-	'Catalin Poclid': 'Europe/Bucharest',
-	'Maria Bumbar': 'Europe/Bucharest',
-	'Mihai Balan': 'Europe/Bucharest',
-	'Cristian Ungureanu': 'Europe/Bucharest',
-	'Daniel Manciu': 'Europe/Bucharest',
-	'Ion Stan': 'Europe/Bucharest',
-	'Sebastian Strulea': 'Europe/Bucharest',
-	'Stefan Dobre': 'Europe/Bucharest',
-	'Iulian Istratescu': 'Europe/Bucharest', 
-	// Ucraine
-	'Viktoriia Chobit':'Europe/Kyiv',
-	'Oleh Chepak':'Europe/Kyiv',
-	'Olha Kovalisko':'Europe/Kyiv',
-	'Liubomyr Mudryi':'Europe/Kyiv',
-	'Natalya Anisimova':'Europe/Kyiv',
-	'Olena Pauk':'Europe/Kyiv',
-	'Serhii Hrydovyi':'Europe/Kyiv',
-	'Valentyn Vovk':'Europe/Kyiv',
-	'Pavlo Kokhan':'Europe/Kyiv',
-	'Lina Gaga':'Europe/Kyiv',
-	'Nataliya Anisimova':'Europe/Kyiv',
-	//Croatia
-	'Kristian Hanzic':'Europe/Zagreb',
-	'Filip Dujam':'Europe/Zagreb',
-	'Mario Galovic':'Europe/Zagreb',
-	'Marko Uremovic':'Europe/Zagreb',
-	'Renato Maretic':'Europe/Zagreb',
-	// Thailand
-	'Micro Skulphan': 'Asia/Bangkok',
-	'Noon Mahawan': 'Asia/Bangkok',
-	'Supawadee Pengchan': 'Asia/Bangkok',
-	'Jason Chee': 'Asia/Bangkok',
-	'Kong Paingjai': 'Asia/Bangkok',
-	'Goe Suta': 'Asia/Bangkok',
-	// China
-	'Roller Yang': 'Asia/Shanghai',
-	'Mason Zhou': 'Asia/Shanghai',
-	'Grace Zhang': 'Asia/Shanghai',
-	'Atom Liu': 'Asia/Shanghai',
-	'Steven Li': 'Asia/Shanghai',
-	'Helen Liu': 'Asia/Shanghai',
-	'Daria Lan': 'Asia/Shanghai',
-	'Sandy Xu': 'Asia/Shanghai',
+// add authors here
 };
 
 // copy of the “no-config” default
